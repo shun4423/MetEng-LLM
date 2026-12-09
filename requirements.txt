@@ -1,6 +1,0 @@
-marker-pdf
-PyMuPDF
-sentence-transformers
-torch
-tqdm
-neo4j
